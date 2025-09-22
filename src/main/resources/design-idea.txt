@@ -1,0 +1,11 @@
+1. The board is a 2-d matrix. All cells initially have 0.
+2. There are 2 players. They will both choose one non-zero number each, say for example 1 and 2.
+3. Now, each player will make moves in alternate turns.
+    >> player can only edit a non-zero cell.
+    >> after each move, we will check winning condition for that move.
+4. since there are 9 cells, the game will be over after 9th move.
+
+==== design
+
+1. Board: (board_matrix, remainingCellsCount) print, updateCell, evaluateWinningCondition
+2. Player: (name, chosenMark)
